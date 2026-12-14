@@ -1,5 +1,7 @@
 # fly8848
 
+English | [中文](README.zh-CN.md)
+
 **I deploy AI agents into messy real-world workflows.**
 
 Not demos. The workflows I ship sit next to humans, PDFs, legacy UIs and APIs that were never designed for a machine — and the agent has to survive that.
