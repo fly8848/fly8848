@@ -9,7 +9,7 @@
 ## 案例
 
 1. **Handoff：不丢线的 agent**
-   一个 Paseo 插件，把正在跑的会话分叉成一个新会话，完整 transcript 预填。摘要在撒谎，transcript 不会。
+   已归档的实验：一个 Paseo 插件，把正在跑的会话分叉成新会话，完整 transcript 预填。Paseo 已于 2026-12 退役，仓以只读形式留档备查。
    [代码 →](https://github.com/fly8848/paseo-handoff)
 
 2. **人站在管线末端的信号采集**
@@ -18,7 +18,6 @@
 
 ## 最近在做什么
 
-- `paseo-handoff`：把会话交接做成一级动作，而不是复制粘贴。
 - 把能泛化的部分写下来：验证优先于评审，协议优先于 prompt。
 
 ## 我怎么工作

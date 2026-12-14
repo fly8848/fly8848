@@ -9,7 +9,7 @@ Not demos. The workflows I ship sit next to humans, PDFs, legacy UIs and APIs th
 ## Case studies
 
 1. **Handoff — agents that don't lose the thread**
-   A Paseo plugin that forks a live session into a new one with the full transcript pre-filled. Summaries lie; transcripts don't.
+   Archived experiment: a Paseo plugin that forks a live session into a new one with the full transcript pre-filled. Paseo was retired in 2026-12; the repo is kept read-only for reference.
    [code →](https://github.com/fly8848/paseo-handoff)
 
 2. **Signal intake with a human at the end of the pipe**
@@ -18,7 +18,6 @@ Not demos. The workflows I ship sit next to humans, PDFs, legacy UIs and APIs th
 
 ## What I'm on now
 
-- `paseo-handoff` — session handoff as a first-class action, not a copy-paste.
 - Writing down the parts that generalize: verification over review, protocols over prompts.
 
 ## How I work
