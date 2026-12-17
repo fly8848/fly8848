@@ -9,4 +9,11 @@
 
 目前维护一个小型 agent 工作区：技能、hooks 和一个无人值守的夜间调度器。
 
+## 归档
+
+早期实验，已归档只读：
+
+- **[paseo-doubao-goal](https://github.com/fly8848/paseo-doubao-goal)** —— Paseo 插件：给 doubao agent 加 Goal 胶囊，按固定间隔往同一个会话续跑 `/goal`。
+- **[paseo-handoff](https://github.com/fly8848/paseo-handoff)** —— Paseo 插件：把当前会话分叉成新的可见会话，完整对话预填进输入框。
+
 想聊就在任意仓开 issue。

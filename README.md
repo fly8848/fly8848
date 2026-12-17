@@ -9,4 +9,11 @@ English | [中文](README.zh-CN.md)
 
 Currently maintaining a small agent workspace: skills, hooks, and an unattended nightly scheduler.
 
+## Archive
+
+Older experiments, kept read-only:
+
+- **[paseo-doubao-goal](https://github.com/fly8848/paseo-doubao-goal)** — a Paseo plugin that adds a Goal pill and a periodic `/goal` loop for doubao agents.
+- **[paseo-handoff](https://github.com/fly8848/paseo-handoff)** — a Paseo plugin that forks a session into a new visible session with the full transcript pre-filled.
+
 Open an issue in any repo if you want to talk.
