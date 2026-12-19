@@ -4,10 +4,10 @@ English | [中文](README.zh-CN.md)
 
 **I deploy AI agents into messy real-world workflows.**
 
-- **[sources](https://github.com/fly8848/sources)** — eleven noisy feeds in, a model filter in the middle, one digest into the chat app the team already lives in. Headless, loud on failure.
+- **[sources](https://github.com/fly8848/sources)** — eleven noisy feeds in, a model filter in the middle, one digest into the chat app the team already lives in. Headless, loud on failure — running since 2026-11-13 without a gap.
 - **[poteto-prompts](https://github.com/fly8848/poteto-prompts)** — annotated Chinese edition of prompts published on X. Original wording beside every translation; commits only when something actually changed.
 
-Currently maintaining a small agent workspace: skills, hooks, and an unattended nightly scheduler.
+Currently maintaining a small agent workspace: skills, hooks, an unattended nightly scheduler, and a self-review loop that files its own issues.
 
 ## Archive
 
